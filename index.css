@@ -1,0 +1,28 @@
+body {
+    border: 2px solid rgb(1, 14, 1);
+    background-color: rgb(245, 243, 137);
+}
+h1 {
+    text-align: center;
+    color: rgb(4, 131, 4) ;
+}
+h2{
+  text-align: center;
+    color: rgb(131, 97, 4) ;  
+}
+h3{
+  text-align: center;
+    color: rgb(4, 112, 131) ;  
+}
+p{
+  text-align: center;
+    color: rgb(0, 0, 0) ;  
+}
+h4 {
+  text-align: center;
+    color: rgb(131, 4, 4) ;  
+}
+img {
+  display: block;
+  margin: auto;
+}
