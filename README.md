@@ -1,27 +1,19 @@
-# 🛕 Jagannath Temple Website
-
-Welcome to my Jagannath Temple website!
-
-## 📖 About
-This website is created to provide information about the famous Jagannath Temple. It is designed using HTML and CSS with a simple and attractive layout.
-
-## ✨ Features
-- Attractive website design.
-- Images of Jagannath Temple.
-- Information about the temple.
-- Simple and user-friendly interface.
-
-## 💻 Technologies Used
-- HTML5
-- CSS3
-
-## 🚀 How to View
-1. Open the website using a web browser.
-2. Explore the different sections.
-3. Enjoy learning about Jagannath Temple.
-
-## 👨‍💻 Created By
-Manas Das
-
-## ❤️ Thank You
-Thank you for visiting my project!
+#Jagannath
+I made this simple website with HTML and CSS just to share a bit about Jagannath. No fancy frameworks or complicated setup—just a clean, quiet page with what I wanted to put up.
+What's on the page
+A video of Jagannath.
+Four photos I picked out.
+Some writing about Jagannath and a few details.
+How it's built
+Just the basics:
+HTML for the text, photos, and video.
+CSS to make everything look neat.
+How to open it
+You don't need to install anything:
+1. Download the folder.
+2. Double-click index.html.
+3. It will open right in your browser.
+Files in here
+index.html — the main page and writing.
+style.css — the styling.
+The video and four photo files.
